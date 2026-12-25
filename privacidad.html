@@ -5,29 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacidad | Fino</title>
 <meta name="description" content="Qué datos recibe Fino a través de su sitio web y para qué los usa.">
-<meta name="theme-color" content="#fdf5e4">
+<meta name="theme-color" content="#0d332b">
 <link rel="icon" type="image/png" sizes="64x64" href="img/icono-64.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="fino.css">
+<style>
+body { background: #fff; }
+.barra { position: static; background: var(--traje); }
+.documento { max-width: 43em; padding: clamp(40px, 6vw, 88px) var(--margen); box-sizing: content-box; }
+.documento h1 { font-weight: 850; font-stretch: 70%; font-size: clamp(3.6rem, 9vw, 7.500rem); line-height: .92; letter-spacing: -.015em; }
+.documento h2 { font-size: clamp(1.700rem, 3vw, 2.500rem); margin: 1.300em 0 .4em; line-height: 1; }
+.documento p + p, .documento li + li { margin-top: .6em; } .fecha { margin: 14px 0 26px; color: #4d5b57; }
+</style>
 </head>
 <body>
-<header class="ancho cabecera">
+<header class="barra">
   <a class="marca" href="./"><img src="img/icono-192.png" width="40" height="40" alt="">Fino</a>
-  <nav aria-label="Principal"><a href="./">Inicio</a></nav>
+  <a href="./">Inicio</a>
 </header>
-<main class="ancho"><div class="documento">
+<main><div class="documento">
 <h1>Privacidad</h1>
 <p class="fecha">Actualizada el 25 de diciembre de 2026</p>
 <p>Esta página explica qué pasa con tus datos en el sitio finouy.com. La app todavía no está publicada. Cuando lo esté, vamos a sumar acá qué datos guarda y cómo los protege.</p>
 <h2>Qué datos recibimos</h2>
-<p>Si nos escribís, recibimos tu dirección de correo y lo que nos cuentes en el mensaje, por ejemplo si usás Android o iPhone. El sitio no tiene formularios, cuentas ni herramientas de seguimiento propias.</p>
+<p>Si nos escribís, recibimos tu dirección de correo y lo que nos cuentes en el mensaje, por ejemplo si usás Android o iPhone. El sitio no tiene cuentas ni herramientas de seguimiento propias.</p>
+<p>Si completás “Avisame”, se abre tu correo con un mensaje ya escrito. Nos llega recién cuando lo mandás. Lo que escribís en “Anotá algo” es una prueba: queda en tu navegador, no nos llega y se borra al cerrar la página.</p>
 <h2>Para qué los usamos</h2>
-<p>Para responderte y avisarte cuando haya una versión de Fino para probar. No vendemos tus datos.</p>
+<p>Para responderte y para avisarte cuando salga Fino. No los usamos para otra cosa ni los vendemos. Si ya no querés que te avisemos, escribinos y te borramos de la lista.</p>
 <h2>Servicios de terceros</h2>
 <ul>
+
 <li>El correo se gestiona con Zoho Mail.</li>
 <li>Las tipografías se cargan desde Google Fonts, que recibe la dirección IP de tu dispositivo.</li>
 <li>El proveedor donde se aloja el sitio puede registrar datos técnicos de cada visita, como la dirección IP.</li>
@@ -36,10 +45,8 @@
 <p>Podés pedirnos ver, corregir o borrar tus datos escribiendo a <a href="mailto:admin@finouy.com">admin@finouy.com</a>. En Uruguay, la Ley 18.331 protege tus datos personales.</p>
 </div></main>
 <footer>
-  <div class="ancho">
-    <p>Fino, hecho en Uruguay. No brinda asesoramiento financiero.</p>
-    <nav aria-label="Legal"><a href="privacidad.html">Privacidad</a><a href="soporte.html">Soporte</a><a href="eliminar-cuenta.html">Eliminar cuenta</a></nav>
-  </div>
+  <p>Fino, Uruguay. No brinda asesoramiento financiero.</p>
+  <nav aria-label="Legal"><a href="https://finouy.com/soporte.html">Soporte</a><a href="https://finouy.com/eliminar-cuenta.html">Eliminar cuenta</a></nav>
 </footer>
 </body>
 </html>

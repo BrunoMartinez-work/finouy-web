@@ -3,105 +3,213 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fino: sabé en qué se te va la plata</title>
-<meta name="description" content="Fino es una app para anotar ingresos y gastos y ver cuánto te queda. La estamos haciendo en Uruguay. Escribinos para probarla primero.">
-<meta name="theme-color" content="#fdf5e4">
-<link rel="canonical" href="https://finouy.com/">
+<title>Fino | ¿Cómo venís de ahorros?</title>
+<meta name="description" content="Fino es la app para saber en qué se te va la plata. Mandale un audio o la foto del ticket y lo anota.">
+<meta name="theme-color" content="#0b0d0d">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="es_UY">
 <meta property="og:url" content="https://finouy.com/">
-<meta property="og:title" content="Fino: sabé en qué se te va la plata">
-<meta property="og:description" content="Una app para anotar ingresos y gastos y ver cuánto te queda. Hecha en Uruguay.">
-<meta property="og:image" content="https://finouy.com/img/compartir.png">
+<meta property="og:title" content="¿Cómo venís de ahorros? Fino.">
+<meta property="og:description" content="La app para saber en qué se te va la plata.">
+<meta property="og:image" content="https://finouy.com/img/compartir.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="64x64" href="img/icono-64.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Share+Tech+Mono&display=swap">
+<link rel="stylesheet" href="fino.css">
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
-<header class="ancho cabecera">
+
+<header class="barra">
   <a class="marca" href="./"><img src="img/icono-192.png" width="40" height="40" alt="">Fino</a>
-  <nav aria-label="Principal"><a href="soporte.html">Soporte</a></nav>
+  <a href="#probar">Quiero probarla</a>
 </header>
 
 <main id="contenido">
-  <section class="ancho portada">
-    <div class="dicho">
-      <h1>Sabé en qué se te va la plata</h1>
-      <p class="bajada">Fino es una app para anotar lo que entra y lo que sale, y ver cuánto te queda. La estamos haciendo en Uruguay.</p>
-      <a class="boton" href="mailto:admin@finouy.com?subject=Quiero%20probar%20Fino&amp;body=Hola%2C%20quiero%20probar%20Fino.%0A%0AMi%20celular%20es%20(Android%20o%20iPhone)%3A%20">Quiero probarla</a>
-      <p class="nota">Todavía no está en las tiendas. Buscamos a las primeras personas que la usen.</p>
-    </div>
-    <figure><img src="img/fino-corbata.webp" width="900" height="1035" alt="Fino, un perro de traje verde, se ajusta la corbata mostaza" fetchpriority="high"></figure>
-  </section>
 
-  <section class="verde">
-    <div class="ancho mes">
-      <div class="texto">
-        <h2>Los bizcochos también cuentan</h2>
-        <p>El alquiler lo tenés claro. Lo que se escapa son los gastos chicos, esos que nadie anota porque da pereza.</p>
-        <p>Fino los junta con el resto y te muestra el número que importa: cuánto te queda hasta fin de mes.</p>
-      </div>
-      <div class="libreta">
-        <table>
-          <caption>Tu mes <span>Ejemplo, en pesos</span></caption>
-          <tbody>
-            <tr><th scope="row">Sueldo<small>Ingreso</small></th><td class="entra">+ 48.000</td></tr>
-            <tr><th scope="row">Alquiler<small>Vivienda</small></th><td>19.500</td></tr>
-            <tr><th scope="row">Súper<small>Comida</small></th><td>3.240</td></tr>
-            <tr><th scope="row">Ómnibus<small>Transporte</small></th><td>1.120</td></tr>
-            <tr><th scope="row">Bizcochos<small>Gastos hormiga</small></th><td>380</td></tr>
-          </tbody>
-          <tfoot><tr><th scope="row">Te quedan</th><td>23.760</td></tr></tfoot>
-        </table>
-      </div>
-    </div>
-  </section>
+<section class="parada" aria-labelledby="pregunta">
+  <h1 class="oculto" id="pregunta">¿Cómo venís de ahorros? Fino.</h1>
+  <div class="foto mueve">
+    <picture>
+      <source media="(max-width: 820px)" srcset="img/parada-cel.webp" width="864" height="1284">
+      <img src="img/parada.webp" width="1920" height="1314" alt="Parada de 18 de Julio. El cartel pregunta: ¿Cómo venís de ahorros? Gira y contesta: Fino. Atrás arranca el 100 a Saravia." fetchpriority="high">
+    </picture>
+    <video data-src="img/parada.mp4" data-cel="img/parada-cel.mp4" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1"></video>
+  </div>
+  <div class="vereda">
+    <p>La app para saber en qué se te va la plata.</p>
+    <a class="boton" href="#probar">Quiero probarla</a>
+  </div>
+</section>
 
-  <section class="ancho etapas">
-    <h2>Primero lo básico, bien hecho</h2>
-    <div class="dos">
-      <div>
-        <h3>En la primera versión</h3>
-        <ul>
-          <li><strong>Ingresos y gastos</strong>Los cargás, los corregís y los borrás cuando quieras.</li>
-          <li><strong>Categorías</strong>Para ver en qué rubro se va cada peso.</li>
-          <li><strong>Un tablero claro</strong>Lo que entró, lo que salió y lo que queda.</li>
+<section class="billetera" aria-labelledby="t-billetera">
+  <div class="mano-billetera"><img src="img/billetera.webp" width="2000" height="1335" alt="Dos manos abren una billetera vacía en la calle." loading="lazy"></div>
+  <div class="letra">
+    <h2 id="t-billetera">Cobraste el&nbsp;5. Hoy&nbsp;es&nbsp;<span class="dia">19</span> <span class="fue-se">y no sabés dónde se te fue la&nbsp;plata.</span></h2>
+    <p>Todavía faltan 2 semanas y pico.</p>
+  </div>
+  <svg class="mosca" viewBox="-20 -20 40 40" aria-hidden="true" hidden>
+    <g stroke="#17130f" stroke-width="1" fill="none" stroke-linecap="round"><path d="M-3-3-9-8l-3 1M-4 1h-7l-3 3M-3 5l-6 6-1 4M3-3l6-5 3 1M4 1h7l3 3M3 5l6 6 1 4"/></g>
+    <g class="alas" fill="#d8dde0" fill-opacity=".62" stroke="#3a342d" stroke-width=".4"><path class="ala" d="M-1.500-3C-9 0-12 9-9.500 14-5 14-1 6-1-2z"/><path class="ala der" d="M1.500-3C9 0 12 9 9.500 14 5 14 1 6 1-2z"/></g>
+    <ellipse cy="5.500" rx="4" ry="6.400" fill="#25201b"/><path d="M-3.700 4h7.400M-3.700 7h7.400M-2.800 9.700h5.600" stroke="#57493a" stroke-width=".7"/>
+    <ellipse cy="-2.500" rx="4.300" ry="4" fill="#332c25"/><path d="M-1.500-5.500v5.500M1.500-5.500v5.500" stroke="#74675a" stroke-width=".6"/>
+    <ellipse cy="-7.600" rx="3.300" ry="2.500" fill="#1b1713"/><ellipse cx="-2.400" cy="-8" rx="1.700" ry="2" fill="#7c2f22"/><ellipse cx="2.400" cy="-8" rx="1.700" ry="2" fill="#7c2f22"/>
+  </svg>
+</section>
+
+<section class="charla" aria-label="¿Cómo venís? Bien. ¿Y de plata? Fino.">
+  <div class="tablas">
+    <dl>
+      <div class="uno"><dt>¿Cómo venís?</dt><dd class="bien">Bien.</dd></div>
+      <div class="dos"><dt>¿Y de plata?</dt><dd class="fino">Fino<span class="punto">.</span></dd></div>
+    </dl>
+    <div class="asoma" aria-hidden="true"><img src="img/fino-corbata-cuerpo.webp" width="757" height="870" alt="" fetchpriority="low"><span><img src="img/fino-corbata-cabeza.webp" width="757" height="870" alt="" fetchpriority="low"><img class="ojos" src="img/fino-corbata-ojos.webp" width="757" height="870" alt="" fetchpriority="low"></span></div>
+    <div class="telon" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="demo" aria-labelledby="t-demo">
+  <div class="mostrador">
+    <h2 id="t-demo">Anotá algo</h2>
+    <div class="charlatan">
+      <p class="globo"><span id="dicho" aria-hidden="true">¿En qué gastaste hoy? Anotalo acá.</span></p>
+      <div class="perro" id="perro" data-pose="senala" role="img" aria-label="Fino, el perro de traje"><img src="img/fino-senala.webp" width="367" height="434" alt=""></div>
+    </div>
+    <p class="oculto" id="dicho-voz" aria-live="polite"></p>
+    <form id="anotar" novalidate>
+      <label class="oculto" for="gasto">Escribí un gasto</label>
+      <div class="renglon">
+        <input id="gasto" type="text" autocomplete="off" maxlength="60" placeholder="450 bizcochos" aria-describedby="error">
+        <button type="submit">Anotar</button>
+      </div>
+      <p id="error" role="alert"></p>
+    </form>
+  </div>
+  <div class="caja">
+    <div class="ranura" aria-hidden="true"></div>
+    <div class="salida">
+      <div class="papel">
+        <p class="mes" id="mes">Diciembre</p>
+        <p class="linea"><time id="fecha">19/12/2026</time><span id="hora">19:42</span></p>
+        <p class="linea doble"><span>Sueldo</span><span>48.000,00</span></p>
+        <ul id="gastos" tabindex="-1" aria-label="Gastos anotados">
+          <li><span class="que">Alquiler</span><span class="cuanto">18.500,00</span></li>
+          <li><span class="que">Comida</span><span class="cuanto">9.200,00</span></li>
+          <li><span class="que">Luz</span><span class="cuanto">2.450,00</span></li>
+          <li><span class="que">Agua</span><span class="cuanto">780,00</span></li>
+          <li><span class="que">Wifi</span><span class="cuanto">1.690,00</span></li>
+          <li><span class="que">Salidas</span><span class="cuanto">5.000,00</span></li>
         </ul>
-      </div>
-      <div class="despues">
-        <h3>Lo que queremos sumar</h3>
-        <ul>
-          <li><strong>Anotar por WhatsApp</strong>Mandás “450 súper” y queda registrado.</li>
-          <li><strong>Audio y foto del ticket</strong>Para cuando no tenés ganas de escribir.</li>
-          <li><strong>Objetivos de ahorro</strong>Cuánto falta para el auto, el viaje o la entrega de la casa.</li>
-        </ul>
+        <p class="linea"><span>Artículos</span><span id="cuantos">6</span></p>
+        <p class="linea total"><span>Te quedan</span><output id="queda" for="gasto">$ 10.380</output></p>
+        <div class="barras" aria-hidden="true"></div>
+        <p class="centro">Montos de ejemplo.<br>Lo que escribas acá no se guarda.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="cierre">
-    <div class="ancho">
-      <div class="texto">
-        <h2>Probala antes que nadie</h2>
-        <p>Escribinos y contanos si usás Android o iPhone. Te avisamos cuando haya una versión para instalar.</p>
-        <a class="boton" href="mailto:admin@finouy.com?subject=Quiero%20probar%20Fino&amp;body=Hola%2C%20quiero%20probar%20Fino.%0A%0AMi%20celular%20es%20(Android%20o%20iPhone)%3A%20">Escribir a Fino</a>
-        <p>¿No se abre tu correo? La dirección es <strong>admin@finouy.com</strong></p>
-      </div>
-      <img src="img/fino-pulgar.webp" width="410" height="440" alt="" loading="lazy">
+<section class="kiosco" aria-labelledby="t-kiosco">
+  <div class="ventana mueve">
+    <img src="img/kiosco.webp" width="1200" height="1304" alt="Kiosco verde de Montevideo con un afiche de Fino que pregunta: ¿Otro alfajor?" loading="lazy">
+    <video data-src="img/kiosco.mp4" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1"></video>
+  </div>
+  <form class="cuenta" id="alfajores">
+    <h2 id="t-kiosco">Uno solo no&nbsp;es&nbsp;nada.</h2>
+    <div class="perilla">
+      <label for="cuantos-alf">Alfajores por mes</label><output id="v-cuantos" for="cuantos-alf">30</output>
+      <input id="cuantos-alf" type="range" min="1" max="60" value="30">
     </div>
-  </section>
+    <div class="perilla">
+      <label for="precio-alf">Cada uno</label><output id="v-precio" for="precio-alf">$ 45</output>
+      <input id="precio-alf" type="range" min="40" max="120" step="5" value="45">
+    </div>
+    <div class="pila" id="pila" aria-hidden="true"></div>
+    <p class="resultado"><output id="al-mes" for="cuantos-alf precio-alf">$ 1.350</output> al mes</p>
+    <p class="anual"><output id="al-anio" for="cuantos-alf precio-alf">$ 16.200</output> al año.</p>
+  </form>
+</section>
+
+<section class="audio" aria-labelledby="t-audio">
+  <div class="mano mueve">
+    <img src="img/audio.webp" width="1000" height="940" alt="Un hombre de lentes de sol y buzo mostaza manda un audio en la calle y se ríe." loading="lazy">
+    <video data-src="img/audio.mp4" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1"></video>
+    <h2 id="t-audio">Mandale un audio y&nbsp;listo.</h2>
+  </div>
+  <div class="telefono">
+    <div class="pantalla">
+      <div class="tope"><img src="img/icono-192.png" width="42" height="42" alt=""><p>Fino<small>en línea</small></p></div>
+      <ul class="mensajes">
+        <li class="yo voz"><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg><span class="onda" aria-hidden="true"><i></i></span><span class="dur">0:04</span><q>Puse ochocientos para el asado</q><time>19:38</time></li>
+        <li class="fino">Anotado. <b>$ 800</b> en Salidas.<time>19:38</time></li>
+        <li class="yo foto-ticket"><img src="img/ticket.webp" width="840" height="1120" alt="Foto de un ticket de supermercado en la mano: yerba, leche, fideos, huevos, queso, dulce de leche y alfajor. Total, 1.066 pesos." loading="lazy"><time>19:44</time></li>
+        <li class="fino">Listo, <b>$ 1.066</b> en Comida. Vi el alfajor.<time>19:44</time></li>
+        <li class="yo">cuánto me queda?<time>19:45</time></li>
+        <li class="fino tarjeta">
+          <div class="arriba"><p>Te quedan <b>$ 8.514</b></p><img src="img/fino-pulgar.webp" width="411" height="435" alt="" loading="lazy"></div>
+          <div class="partes"><p class="gastar"><b>$ 4.514</b> para gastar</p><p class="ahorrar"><b>$ 4.000</b> para tu ahorro</p></div>
+          <p class="pordia">Son <b>$ 265</b> por día hasta que cobres.</p><time>19:45</time>
+        </li>
+      </ul>
+      <div class="escribir" aria-hidden="true"><span>Mensaje</span><svg viewBox="0 0 24 24"><path d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 0 0-7 0v6A3.5 3.5 0 0 0 12 15zm6.5-3.5a6.5 6.5 0 0 1-13 0h-2a8.5 8.5 0 0 0 7.5 8.4V23h2v-3.100a8.500 8.500 0 0 0 7.500-8.400z"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<section class="numeros" aria-labelledby="t-ahorro">
+  <div class="cabeza">
+    <h2 id="t-ahorro">Hubieras ahorrado <output id="ahorro">$ 5.318.</output></h2>
+    <div class="sacar" role="group" aria-label="Gastos que podías evitar" id="sacar"><p>Sacá lo que podías evitar:</p></div>
+  </div>
+  <figure class="mes-grafica">
+    <figcaption>Lo que llevás gastado en diciembre, sin contar alquiler, luz, agua ni wifi</figcaption>
+    <div class="lienzo" id="lienzo" tabindex="0" role="group" aria-label="Gráfica del gasto acumulado del 1 al 19 de diciembre. Con las flechas recorrés los días."></div>
+    <p class="oculto" id="dia-voz" aria-live="polite"></p>
+  </figure>
+</section>
+
+<section class="fue" aria-labelledby="t-fue">
+  <div class="fue-cabeza">
+    <h2 id="t-fue">¿Y en qué se&nbsp;fue?</h2>
+    <div class="modos" role="group" aria-label="Cómo verlo">
+      <button type="button" data-modo="flujo" aria-pressed="true">Por categoría</button>
+      <button type="button" data-modo="dias" aria-pressed="false">Día por día</button>
+    </div>
+  </div>
+  <div class="fue-cuerpo">
+    <div class="escenario"><div id="flujo" role="group" aria-label="El sueldo repartido por categoría"></div><div id="dias" role="group" aria-label="Diciembre, día por día" hidden></div></div>
+    <div class="talon"><div class="papel" id="talon" aria-live="polite"></div></div>
+  </div>
+  <p class="ejemplo">Montos de ejemplo.</p>
+</section>
+
+<section class="espera" id="probar" aria-labelledby="t-espera">
+  <img src="img/garita.webp" width="1900" height="1577" alt="Garita de madera vacía en la Rambla de Montevideo. En el cartel, un perro de traje saluda: Ya viene." loading="lazy">
+  <div class="fila">
+    <h2 id="t-espera">Todavía no&nbsp;llegó.</h2>
+    <p>Dejanos tu mail o tu celular y te avisamos cuando salga.</p>
+    <form id="avisame" novalidate>
+      <label for="contacto">Mail o celular</label>
+      <div class="renglon">
+        <input id="contacto" name="contacto" type="text" autocomplete="email" maxlength="120" aria-describedby="error-contacto">
+        <button type="submit">Avisame</button>
+      </div>
+      <p id="error-contacto" role="alert"></p>
+      <p id="gracias" role="status"></p>
+    </form>
+    <p class="chico">Lo usamos solo para eso. <a href="privacidad.html">Privacidad</a></p>
+  </div>
+</section>
+
 </main>
 
 <footer>
-  <div class="ancho">
-    <p>Fino, hecho en Uruguay. No brinda asesoramiento financiero.</p>
-    <nav aria-label="Legal"><a href="privacidad.html">Privacidad</a><a href="soporte.html">Soporte</a><a href="eliminar-cuenta.html">Eliminar cuenta</a></nav>
-  </div>
+  <p>Fino, Uruguay. No brinda asesoramiento financiero.</p>
+  <nav aria-label="Legal"><a href="privacidad.html">Privacidad</a><a href="https://finouy.com/soporte.html">Soporte</a><a href="https://finouy.com/eliminar-cuenta.html">Eliminar cuenta</a></nav>
+  <p class="creditos">Los carteles y el ticket son fotomontajes, y el movimiento de la calle en la parada está hecho con IA. Fotos de paradas: Andrés Franchi Ugart… (<a href="https://commons.wikimedia.org/wiki/File:Parada_de_Omnibus_sobre_18_de_Julio_-_panoramio.jpg">18 de Julio</a> y <a href="https://commons.wikimedia.org/wiki/File:Parada_de_Omnibus_vista_desde_Rambla_Republica_de_Chile_-_panoramio.jpg">Rambla</a>), modificadas, con licencia <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es">CC BY-SA 3.0</a>. Otras fotos: Marcelo Riveiro, gülsüm y Karola G (Pexels), Emil Kalibradov (Unsplash). Video del audio: Pexels.</p>
 </footer>
+<script src="fino.js"></script>
+<script src="numeros.js"></script>
 </body>
 </html>
